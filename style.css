@@ -1,0 +1,474 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    --bg-color: #080808;
+    --text-color: #ffffff;
+    --main-color: #e4b381;
+}
+
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+body{
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* HEADER */
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 3rem 9%;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(20px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 100;
+}
+
+.logo{
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--text-color);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.logo:hover{
+    transform: scale(1.1);
+}
+
+span{
+    color: var(--main-color);
+}
+
+.navbar a{
+    font-size: 1.8rem;
+    color: white;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.navbar a:hover,
+.navbar a.active{
+    color: var(--main-color);
+    border-bottom: 3px solid var(--main-color);
+}
+
+#menu-icon{
+    font-size: 3.6rem;
+    color: var(--main-color);
+    display: none;
+    cursor: pointer;
+}
+
+section{
+    min-height: 100vh;
+    padding: 10rem 9% 10rem;
+}
+
+/* HOME SECTION */
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 8rem;
+    background: url(images/nnn.jpeg) center no-repeat;
+    background-size: cover;
+}
+
+.home-content h3{
+    font-size: 3.2rem;
+    font-weight: 700;
+}
+
+.home-content h1{
+    font-size: 8rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.home-content p{
+    font-size: 1.8rem;
+    max-width: 750px;
+    margin: 3rem 0;
+}
+
+.btn{
+    padding: 1rem 2.8rem;
+    background: var(--main-color);
+    font-size: 1.6rem;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 0.5rem;
+    transition: 0.3s ease;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+    background: var(--bg-color);
+    color: var(--main-color);
+    border-color: var(--main-color);
+}
+
+/* ABOUT SECTION */
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(images/coff.jpg) center/cover no-repeat;
+}
+
+.heading{
+    font-size: 8rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.about-content{
+    backdrop-filter: blur(10px);
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 5rem;
+    border-radius: 2rem;
+    text-align: center;
+    max-width: 800px;
+}
+
+.about-content p{
+    font-size: 2rem;
+    margin: 2rem 0 3rem;
+}
+
+/* COFFEES SECTION */
+.coffees{
+    background: var(--bg-color);
+}
+
+.coffees-container{
+    margin-top: 10rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+}
+
+.coffees-box{
+    border: 2px solid var(--main-color);
+    border-radius: 2rem;
+    overflow: hidden;
+    height: 450px;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.coffees-box:hover{
+    transform: translateY(-10px);
+}
+
+.coffees-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s ease;
+}
+
+.coffees-box:hover img{
+    transform: scale(1.05);
+}
+
+.coffees-info{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    transition: 0.5s ease;
+    background: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+}
+
+.coffees-info:hover{
+    opacity: 1;
+    background: radial-gradient(rgba(0, 0, 0, 0.4), var(--main-color));
+}
+
+.coffees-info h4{
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.coffees-info p{
+    font-size: 1.6rem;
+    margin: 1rem 0;
+}
+
+.coffees-info a{
+    font-size: 3rem;
+    color: var(--main-color);
+    transition: 0.3s ease;
+}
+
+.coffees-info a:hover{
+    color: var(--text-color);
+    transform: scale(1.2);
+}
+
+/* REVIEWS SECTION */
+.reviews{
+    background-color: var(--bg-color);
+}
+
+.reviews h2{
+    margin-bottom: 10rem;
+}
+
+.reviews-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 8rem;
+}
+
+.reviews-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 500px;
+    padding: 3rem 2rem;
+    border-radius: 2rem;
+    text-align: center;
+    border: 0.2rem solid var(--main-color);
+    cursor: pointer;
+    transition: 0.4s ease;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.reviews-box:hover{
+    transform: scale(1.02);
+    background-color: white;
+    color: black;
+}
+
+.reviews-box i{
+    font-size: 7rem;
+    color: var(--main-color);
+    margin-bottom: 2rem;
+}
+
+.reviews-box h3{
+    font-size: 2.4rem;
+    margin-bottom: 2rem;
+    color: var(--main-color);
+}
+
+.reviews-box p{
+    font-size: 1.6rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.reviews-box .btn{
+    margin-top: auto;
+}
+
+/* CONTACT SECTION */
+.contact{
+    background-color: var(--bg-color);
+    min-height: auto; /* Override the section min-height */
+    padding: 10rem 9% 5rem; /* Reduced bottom padding */
+}
+
+.contact h2{
+    margin-bottom: 3rem;
+}
+
+.contact form{
+    max-width: 70rem;
+    margin: 1rem auto;
+    text-align: center;
+}
+
+.contact form .input-box{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.contact form .input-box input{
+    flex: 1 1 45%; /* Make inputs take 45% width each */
+    min-width: 300px;
+}
+
+.contact form .input-box input,
+.contact form textarea{
+    width: 100%;
+    padding: 1.5rem;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    background: var(--bg-color);
+    border-radius: 0.8rem;
+    border: 2px solid var(--main-color);
+    margin: 1rem 0;
+    resize: none;
+}
+
+.contact form textarea{
+    height: 200px;
+}
+
+.contact form .btn{
+    margin-top: 2rem;
+}
+
+/* FOOTER SECTION */
+.footer{
+    position: relative;
+    width: 100%;
+    padding: 40px 0;
+    background-color: var(--main-color);
+    text-align: center;
+}
+
+.footer .social{
+    text-align: center;
+    padding-bottom: 25px;
+    color: white;
+}
+
+.footer .social a{
+    font-size: 25px;
+    color: white;
+    border: 2px solid white;
+    width: 42px;
+    height: 42px;
+    line-height: 42px;
+    display: inline-block;
+    text-align: center;
+    border-radius: 50%;
+    margin: 0 10px;
+    transition: 0.3s ease-in-out;
+}
+
+.footer .social a:hover{
+    transform: scale(1.2) translateY(-10px);
+    background-color: white;
+    color: var(--main-color);
+}
+
+.footer ul{
+    margin-top: 0;
+    padding: 0;
+    font-size: 1.8rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.footer ul li{
+    display: inline-block;
+    padding: 0 15px;
+}
+
+.footer ul li a{
+    color: white;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s ease;
+    font-size: 1.6rem;
+}
+
+.footer ul li a:hover{
+    border-bottom: 3px solid white;
+}
+
+.footer .copyright{
+    margin-top: 50px;
+    text-align: center;
+    font-size: 1.6rem;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .coffees-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .reviews-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .contact form .input-box input {
+        flex: 1 1 100%; /* Stack inputs on smaller screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .coffees-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .reviews-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .home-content h1 {
+        font-size: 6rem;
+    }
+    
+    .heading {
+        font-size: 6rem;
+    }
+    
+    #menu-icon {
+        display: block;
+    }
+    
+    .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.9);
+        display: none;
+        flex-direction: column;
+        padding: 2rem 0;
+    }
+    
+    .navbar.active {
+        display: flex;
+    }
+    
+    .navbar a {
+        margin: 1.5rem 0;
+        font-size: 2rem;
+    }
+    
+    .footer ul li {
+        display: block;
+        margin: 10px 0;
+    }
+}
